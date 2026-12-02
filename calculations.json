@@ -1,0 +1,15 @@
+{
+  "B_max": 52.08,
+  "W": 1000,
+  "M": 0.0651,
+  "M_rounded_up": 1,
+  "camera_count": 8,
+  "camera_bitrate_mbps": 6.51,
+  "max_utilization": 0.8,
+  "floor_1_pc": 10,
+  "floor_2_pc": 20,
+  "floor_1_traffic_mbps": 236.04,
+  "floor_2_traffic_mbps": 436.04,
+  "floor_1_free_rj45": 8,
+  "floor_2_free_rj45": 23
+}
